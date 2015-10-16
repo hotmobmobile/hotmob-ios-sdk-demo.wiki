@@ -1,9 +1,7 @@
 # Installation
-
 This guides shows you how to install Hotmob iOS SDK into your project.
 
 ## Prerequisites
-
 * Xcode 6.0 or above is required
 * Developing for iOS 6.0 or above
 
