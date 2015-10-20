@@ -12,7 +12,7 @@ Download the latest SDK here.
 
 # Integrate the Hotmob iOS SDK
 1. Import the SDK into Xcode  
-  * Open the project. Right click on your project, and then choose “Add Files to <your project name>”.  
+  * Open the project. Right click on your project, and then choose “Add Files to [Your project name]”.  
   * Select “HotmobSDK.bundle”, "HotmobSDK.a" and "HotmobManager.h". Choose “Copy items into destination group’s folder (if needed)” and “Create groups for any added folders”.  And then click “Add”.  
   * You will see the following files were imported into your project.  
 2. In “Info” tab, add “View controller-based status bar appearance” key, set the type to “Boolean”, and set the value to “NO”.  
