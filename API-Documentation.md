@@ -1,3 +1,0 @@
-# HotmobManager
-
-# HotmobManagerDelegate
