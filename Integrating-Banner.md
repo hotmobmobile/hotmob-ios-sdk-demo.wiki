@@ -3,6 +3,7 @@ This document describes the detail process of integrating the Hotmob banner into
 
 # Prerequisites
 * Integrated Hotmob iOS SDK into your application project.
+* Please contact Hotmob to obtain corresponding Ad Code for your integration.
 
 # Sample Code
 You can get the sample code from here.
@@ -20,6 +21,9 @@ You can get the sample code from here.
 ```objectivec
 self.hotmobBanner = [HotmobManager getBanner:self delegate:self identifier:@"identifier" adCode:@"hotmob_adcode" size:CGRectMake(0, 0, self.view.frame.size.width, 50)];  
 ```
+You can set any NSString value into `identifier`.  
+For `adCode`, please contact Hotmob to obtain suitable ad code.
+
 4.) Add the banner into the current view as a subview.  
 ```objectivec
 [self.view addSubview:self.hotmobBanner];  
@@ -28,14 +32,23 @@ self.hotmobBanner = [HotmobManager getBanner:self delegate:self identifier:@"ide
 
 # Handle Dynamic Banner
 For handling dynamic banner, you should implement the following delegate methods:
+
 1.) `didLoadBanner:` - This function will be called when there is a banner ad returns.  
 The application should adjust the user interface to fit the banner.  
+
+To obtain the banner height, please use the following code:
+```objectivec
+    float bannerHeight = ((UIView *)obj).frame.size.height;
+```
+
 Usage:  
 ```objectivec
 - (void)didLoadBanner:(id)obj {  
     // Add your implementation here.
 }
 ```
+
+For `didLoadBanner:` integration in Table View and Composer View, please refer to the FAQ.
 
 2.) `openNoAdCallback:` - This function will be called when there is no banner ad returns.  
 Tha application should adjust the user interface to handle hiding banner.  
@@ -46,6 +59,8 @@ Usage:
 }
 ```
 
+For `openNoAdCallback:` integration in Table View and Composer View, please refer to the FAQ.
+
 3.) `didLoadFailed:` - This function will be called when the banner ad cannot be loaded properly.  
 Tha application should adjust the user interface to handle hiding banner.  
 Usage:
@@ -54,6 +69,8 @@ Usage:
     // Add your implementation here.
 }
 ```
+
+For `didLoadFailed:` integration in Table View and Composer View, please refer to the FAQ.
 
 # Ads Reloading
 Hotmob SDK handles banner reload for the following situation:
@@ -74,10 +91,18 @@ Hotmob suggests reload the banner in the following situation:
 * Changing categories by pressing button.
 
 # Implementation with Third-party UI Framework
+If your application contains third-party UI Framework which affects properties of UIViewController, you should handle additional settings.  
+Please refer to FAQ for details.
 
 # Best Practice
-* Banner Fade-in
-* Banner Fade-out
-* Banner Auto Refresh
-* Receiving Delegate Callbacks
-* Optional Message Prompt for Click Functions
+Every app developers should ensure that the Hotmob Banner must match the following requirements:
+
+1. A correct ad code should be used in every Hotmob Banner / Popup.
+2. Banner should be reloaded for the following situations:
+  * Changing Tabs
+  * Changing page
+  * Refresh the page in any ways
+  * When Hotmob in-app browser was closed
+  * When the app was resumed from background or sleep mode.
+3. Avoiding calling the same banner or popup ad code repeatly in a very short time range.
+4. When changing page or tabs, the old banner must be removed / destroyed completely after page transition animation is finished.
