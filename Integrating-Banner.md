@@ -8,27 +8,27 @@ This document describes the detail process of integrating the Hotmob banner into
 You can get the sample code from here.
 
 # Basic Integration
-1. At the top of the Header File, import HotmobManager.h.  
+1.) At the top of the Header File, import HotmobManager.h.  
 ```objectivec
 #import "HotmobManager.h"  
 ```
-2. At the Header file, declare the HotMobBannerDelegate protocol.  
+2.) At the Header file, declare the HotMobBannerDelegate protocol.  
 ```objectivec
 @interface MyViewController : UIViewController <HotmobManagerDelegate>  
 ```
-3. In `- (void)viewWillAppear:`, Create an instance of HotmobManager.  
+3.) In `- (void)viewWillAppear:`, Create an instance of HotmobManager.  
 ```objectivec
 self.hotmobBanner = [HotmobManager getBanner:self delegate:self identifier:@"identifier" adCode:@"hotmob_adcode" size:CGRectMake(0, 0, self.view.frame.size.width, 50)];  
 ```
-4. Add the banner into the current view as a subview.  
+4.) Add the banner into the current view as a subview.  
 ```objectivec
 [self.view addSubview:self.hotmobBanner];  
 ```
-5. You can build the project and test whether the banner can be shown properly.
+5.) You can build the project and test whether the banner can be shown properly.
 
 # Handle Dynamic Banner
 For handling dynamic banner, you should implement the following delegate methods:
-1. `didLoadBanner:` - This function will be called when there is a banner ad returns.  
+1.) `didLoadBanner:` - This function will be called when there is a banner ad returns.  
 The application should adjust the user interface to fit the banner.  
 Usage:  
 ```objectivec
@@ -37,7 +37,7 @@ Usage:
 }
 ```
 
-2. `openNoAdCallback:` - This function will be called when there is no banner ad returns.  
+2.) `openNoAdCallback:` - This function will be called when there is no banner ad returns.  
 Tha application should adjust the user interface to handle hiding banner.  
 Usage:  
 ```objectivec
@@ -46,7 +46,7 @@ Usage:
 }
 ```
 
-3. `didLoadFailed:` - This function will be called when the banner ad cannot be loaded properly.  
+3.) `didLoadFailed:` - This function will be called when the banner ad cannot be loaded properly.  
 Tha application should adjust the user interface to handle hiding banner.  
 Usage:
 ```objectivec
