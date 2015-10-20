@@ -22,7 +22,7 @@ self.hotmobBanner = [HotmobManager getBanner:self delegate:self identifier:@"ide
 ```
 4. Add the banner into the current view as a subview.  
 ```objectivec
-[self.view addSubview:self.hotmobBanner]l  
+[self.view addSubview:self.hotmobBanner];  
 ```
 5. You can build the project and test whether the banner can be shown properly.
 
