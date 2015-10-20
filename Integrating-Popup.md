@@ -3,6 +3,7 @@ This document describes the detail process of integrating the Hotmob Popup Ad in
 
 # Prerequisites
 * Integrated Hotmob iOS SDK into your application project.
+* Please contact Hotmob to obtain corresponding Ad Code for your integration.
 
 # Sample Code
 You can get the sample code from here.
@@ -17,8 +18,7 @@ You can get the sample code from here.
 [HotmobManager getPopup:nil delegate:self identifier:@"identifier" adCode:@"hotmob_adcode" showWhenResume:YES autoRefresh:YES];
 ```
 
-3.) Test whether HotmobBannerView can be shown properly.
+You can set any NSString value into `identifier`.  
+For `adCode`, please contact Hotmob to obtain suitable ad code.
 
-# Best Practice
-* Receiving Delegate Callbacks
-* Handling Popup does not require show when resume
+3.) Test whether HotmobBannerView can be shown properly.
