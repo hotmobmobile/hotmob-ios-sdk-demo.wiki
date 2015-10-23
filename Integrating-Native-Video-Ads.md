@@ -11,8 +11,6 @@ You can get the sample code from [here](https://github.com/hotmobmobile/hotmob-i
 # Basic Integration
 For Banner integration, please refer to "[Integrating Banner](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Banner)".
 
-For Popup integration, please refer to "[Integrating Popup](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Popup)".
-
 The [Integrating Banner](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Banner) can help to integrate the basic Native video Ads. If want to have the auto play or pause function when scroll-on or scroll-off screen can reference the following coding.
 
 If the superview of the banner your added is the subclass of `UIScrollViewController` and the banner need to have the auto play or pause function. Can add the following code to ViewController. 
