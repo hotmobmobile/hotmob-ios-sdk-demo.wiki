@@ -27,7 +27,7 @@ If the superview of the banner your added is the subclass of `UIScrollViewContro
 `+ (void)calculateBannerPositionWithView:(UIScrollView *) cellItems:(NSArray *) forVideoAdsBannerCell:(UIView *) andBanner:(UIView *);` is going the calculate the banner is that fully showing on screen if not the manager will pause the video.
 
 ```objectivec
-  #pragma mark - HotmobManagerDelegate
+#pragma mark - HotmobManagerDelegate
 - (void)didShowBanner:(id)obj {
       [self.tableView reloadRowsAtIndexPaths:@[[NSIndexPath indexPathForRow:11 inSection:0]] withRowAnimation:UITableViewRowAnimationFade];
       [HotmobManager calculateBannerPositionWithView:self.tableView cellItems:self.tableView.visibleCells forVideoAdsBannerCell:_bannerViewCell andBanner:_bannerView];
