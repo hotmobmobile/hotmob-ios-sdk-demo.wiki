@@ -41,4 +41,6 @@ When the delegate `- (void)didShowBanner:` is fired need to though this function
 # Handling when Native Video Ads Play Sound
 Hotmob Native Video Ads can play the Video Ads with sound playing. When there is other audio source playing sound, the sounds from Native Video Ads and the audio source will be overlapped.
 
-When Native Video Ads need to play sound `- (void)hotmobBanner:(id)obj isReadyChangeSoundSettings:(BOOL);` will fired.
+When Native Video Ads need to play sound or stop play sound `- (void)hotmobBanner:(id)obj isReadyChangeSoundSettings:(BOOL);` will fired. Affiliate need to pause audio streaming in your application.
+
+If that have any question on this part. Please contact us.
