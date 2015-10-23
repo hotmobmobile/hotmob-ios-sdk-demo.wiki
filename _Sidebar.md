@@ -1,5 +1,6 @@
 * [Home](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki)
-* [Overview](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Overview)
+* [Life-Cycle](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Overview)
+* [Delegate method](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Overview)
 * [Getting Started](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Getting-Started)
 * [Integrating Banner](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Banner)
 * [Integrating Popup](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Popup)
