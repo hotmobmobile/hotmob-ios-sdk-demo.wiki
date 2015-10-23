@@ -14,4 +14,4 @@
   * [Integrating Banner and Popup Third Party Ad Networks](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Third-Party-Ad-Network-for-iOS)
 
 ## FAQ  
-  * FAQ
+  * [FAQ](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/FAQ)
