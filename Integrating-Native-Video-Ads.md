@@ -6,7 +6,7 @@ This document describes the detail process of integrating the Hotmob Banner and 
 * Please contact Hotmob to obtain corresponding Ad Code for your integration.
 
 # Sample code
-You can get the sample code from here.
+You can get the sample code from [here](https://github.com/hotmobmobile/hotmob-ios-sdk/archive/master.zip).
 
 # Basic Integration
 For Banner integration, please refer to "[Integrating Banner](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Banner)".
