@@ -2,7 +2,8 @@
   * [Getting Started](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Getting-Started)
 
 ## Overview 
-  * [Overview](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Overview)
+  * [Life-cycle](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Overview)
+  * [Call-back](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Overview)
 
 ## Integrating the Hotmob SDK  
   * [Integrating Banner](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Banner)
