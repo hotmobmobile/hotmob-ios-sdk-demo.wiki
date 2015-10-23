@@ -6,7 +6,7 @@ This document describes the detail process of integrating the Hotmob Popup Ad in
 * Please contact Hotmob to obtain corresponding Ad Code for your integration.
 
 # Sample Code
-You can get the sample code from here.
+You can get the sample code from [here](https://github.com/hotmobmobile/hotmob-ios-sdk/archive/master.zip).
 
 # Basic Integration
 1.) At the top of the App Delegate Header File, import HotmobManager.h.  
