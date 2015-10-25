@@ -9,7 +9,7 @@ We currently only support Google SDK Mediation at the current release.
 * Please contact Hotmob to obtain corresponding Ad Code for your integration.
 
 # Sample Code
-You can get the sample code from here.
+You can get the sample code from [here](https://github.com/hotmobmobile/hotmob-ios-sdk/archive/master.zip).
 
 # Google DFP Mediation Banner Integration
 1. Integrate [Google DFP banner](https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/banner) into your project.
