@@ -3,7 +3,7 @@
 
 ## Overview 
   * [SDK Life-Cycle](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Overview)
-  * [Delegate method](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Overview)
+  * [Delegate method](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Overview#delegate-method)
 
 ## Integrating the Hotmob SDK  
   * [Integrating Banner](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Banner)
