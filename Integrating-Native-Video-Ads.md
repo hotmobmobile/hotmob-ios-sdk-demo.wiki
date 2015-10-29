@@ -11,7 +11,8 @@ You can get the sample code from [here](https://github.com/hotmobmobile/hotmob-i
 # Basic Integration
 For Banner integration, please refer to "[Integrating Banner](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Banner)".
 
-The [Integrating Banner](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Banner) can help to integrate the basic Native video Ads. If want to have the auto play or pause function when scroll-on or scroll-off screen can reference the following coding.
+# Handling Native Video Ads auto-pause while scroll-off screen
+If want to have the auto play or pause function when scroll-on or scroll-off screen can reference the following coding.
 
 If the superview of the banner your added is the subclass of `UIScrollViewController` and the banner need to have the auto play or pause function. Can add the following code to ViewController. 
 
@@ -36,7 +37,7 @@ When the delegate `- (void)didShowBanner:` is fired need to though this function
 
 
 
-# Handling when Native Video Ads Play Sound
+# Avoid audio source overlapping
 Hotmob Native Video Ads can play the Video Ads with sound playing. When there is other audio source playing sound, the sounds from Native Video Ads and the audio source will be overlapped.
 
 When Native Video Ads need to play sound or stop play sound `- (void)hotmobBanner:(id)obj isReadyChangeSoundSettings:(BOOL);` will fired. Affiliate need to pause audio streaming in your application.
