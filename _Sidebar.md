@@ -2,7 +2,7 @@
 **[Getting Started](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Getting-Started)**<br/>
 
 ###### Overview
-* [Life-cycle](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Overview#life-cycle)
+* [SDK Life-cycle](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Overview#life-cycle)
 * [Delegate method](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Overview#delegate-method)
 
 ###### Integrating the Hotmob SDK
