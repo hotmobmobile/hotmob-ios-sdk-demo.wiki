@@ -1,7 +1,7 @@
 # Integrating Third Party Ad Network for iOS
-This document describes the detail process of integrating the Thiry Party Ad Network with Hotmob Banner and/or Popup support.
+This document describes the detail process of integrating the Third Party Ad Network with Hotmob Banner and/or Popup support.
 
-We currently only support Google SDK Mediation at the current release.
+We currently only support Google DFP (DoubleClick For Publisher) Mediation at the current release.
 
 # Prerequisites
 * Installed Google Mobile Ads SDK version 7.5.0 or above
@@ -25,7 +25,7 @@ You can get the sample code from [here](https://github.com/hotmobmobile/hotmob-i
   * Add the ad unit created in step 1 into targeting.  
 6. Go to the line item you have just created, and create a new creative.  
   * Choose “SDK Mediation” at the first page.  
-7. At the next page, fill in the following informations:  
+7. At the next page, fill in the following information:  
   * Name: [Any name you decided]  
   * Location data: Inactive  
   * Network timeout: [You can set any network timeout in milliseconds.]  
@@ -54,7 +54,7 @@ After the order was changed to delivering state, you can see the result of media
   * Add the ad unit created in step 1 into targeting.  
 6. Go to the line item you have just created, and create a new creative.  
   * Choose “SDK Mediation” at the first page.  
-7. At the next page, fill in the following informations:  
+7. At the next page, fill in the following information:  
   * Name: [Any name you decided]  
   * Location data: Inactive  
   * Network timeout: [You can set any network timeout in milliseconds.]  
@@ -79,5 +79,5 @@ Every app developers should ensure that the Hotmob Banner and Popup must match t
   * Refresh the page in any ways
   * When Hotmob in-app browser was closed
   * When the app was resumed from background or sleep mode.
-3. Avoiding calling the same banner or popup ad code repeatly in a very short time range.
+3. Avoiding calling the same banner or popup ad code repeatedly in a very short time range.
 4. When changing page or tabs, the old banner must be removed / destroyed completely after page transition animation is finished.
