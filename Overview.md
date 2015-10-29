@@ -1,4 +1,4 @@
-Life Cycle
+SDK Life-Cycle
 ===
 
 ![](http://download.hot-mob.com/Hotmob%20SDK%20Life%20Cycle.png)
