@@ -11,7 +11,7 @@
 * [Integrating Native Video Ads](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Native-Video-Ads)
 
 ###### Integrating with Third Party Networks
-* [Integrating Third Party Ad Network for iOS](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Third-Party-Ad-Network-for-iOS)
+* [Integrating Third Party Ad Networks](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Third-Party-Ad-Network-for-iOS)
 
 ###### FAQ
 * [FAQ](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/FAQ)
