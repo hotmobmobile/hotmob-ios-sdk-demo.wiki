@@ -26,8 +26,8 @@ Hotmob iOS SDK only supports projects with Automatic Reference Counting (ARC).
 If your mobile application does not support ARC, you should enable ARC.  
 
 1. In "Build Settings", set the value to "NO" for "Objective-C Automatic Reference Counting".  
-![](http://wap.hot-mob.com/githubimg/image014.png)  
+![](http://wap.hot-mob.com/githubimg/image017.png)  
 2. If your application contains file does not support ARC, add `-fno-objc-arc` to those files.  
   * In "Build Phases", choose "Compile Sources".  
   * Double click on the files does not support ARC. Add `-fno-objc-arc` in the dialog.  
-  ![](http://wap.hot-mob.com/githubimg/image016.png)
+  ![](http://wap.hot-mob.com/githubimg/image018.png)
