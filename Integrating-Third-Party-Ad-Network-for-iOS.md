@@ -84,7 +84,7 @@ If the banner need to display with screen width, you should set the width value 
 Code Fragment:  
 ```objectivec
     // Set fixed width banner
-    [HotmobManager setBannerWidth:200];
+    [HotmobManager setBannerWidth:320];
 
     self.bannerView = [[DFPBannerView alloc] initWithAdSize:kGADAdSizeSmartBannerPortrait origin:CGPointMake(0, 0)];
     _bannerView.delegate = self;
