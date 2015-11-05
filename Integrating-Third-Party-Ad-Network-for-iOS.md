@@ -69,6 +69,32 @@ After the order was changed to delivering state, you can see the result of media
 8. Once the creative was created and and activated, the order will become in ready state. You need to wait for around 24 hours until the order was changed to delivering state.  
 After the order was changed to delivering state, you can see the result of mediation.
 
+# Handling on fixed size banner
+If there is at least one banner requires fixed width, you must add the following line before calling Google Ads:
+```objectivec
+[HotmobManager setBannerWidth:width];
+```
+where `width` represents the banner width in float value.
+
+If the banner need to display with screen width, you should set the width value to 0:
+```objectivec
+[HotmobManager setBannerWidth:0];
+```
+
+Code Fragment:  
+```objectivec
+    // Set fixed width banner
+    [HotmobManager setBannerWidth:200];
+
+    self.bannerView = [[DFPBannerView alloc] initWithAdSize:kGADAdSizeSmartBannerPortrait origin:CGPointMake(0, 0)];
+    _bannerView.delegate = self;
+    _bannerView.adSizeDelegate = self;
+    
+    _bannerView.adUnitID = @"adUnitID";
+    _bannerView.rootViewController = self;
+    [_bannerView loadRequest:[DFPRequest request]];
+```
+
 # Best Practice
 Every app developers should ensure that the Hotmob Banner and Popup must match the following requirements:
 
