@@ -1,8 +1,8 @@
 SDK Life-Cycle
 ===
 
-![](http://download.hot-mob.com/Hotmob%20SDK%20Life%20Cycle.png)
 ![](http://download.hot-mob.com/cycle.png)
+![](http://download.hot-mob.com/Hotmob%20SDK%20Life%20Cycle.png)
 
 Functions Usage
 ===
