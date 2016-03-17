@@ -31,6 +31,10 @@ Get the HotmobPopup object, and enable auto refresh as default
 ```
 Get the HotmobPopup object.
 
+```objectivec
++ (void)setCurrentViewController:(UIViewController *)viewController
+```
+Notify HotmobManager the current viewController
 Delegate method
 ===
 
