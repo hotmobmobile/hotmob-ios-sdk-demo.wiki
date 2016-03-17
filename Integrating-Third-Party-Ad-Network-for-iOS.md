@@ -101,10 +101,10 @@ Hotmob can serve Native Video Ads through Google Mediation, which can play the V
 In order to avoid sound overlapping, you should add the following handlings:
 
 1. Create an observer in NSNotificationCenter to receive broadcasting from Hotmob Video Ads:
-Please note that the parameter `HotmobBannerReadyChangeSoundSettingsNotification` can be found in either `HotmobCustomEventBanner` or `HotmobCustomEventInterstitial`. 
-```objectivec
+  Please note that the parameter `HotmobBannerReadyChangeSoundSettingsNotification` can be found in either `HotmobCustomEventBanner` or `HotmobCustomEventInterstitial`. 
+  ```objectivec
     [[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(hotmobBannerReadyChangeSoundSettings:) name:HotmobBannerReadyChangeSoundSettingsNotification object:nil];
-```
+  ```
 2. Create a method for your sound handling:
 ```objectivec
 - (void)hotmobBannerReadyChangeSoundSettings:(NSNotification *)notification
