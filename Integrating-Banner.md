@@ -17,7 +17,7 @@ You can get the sample code from [here](https://github.com/hotmobmobile/hotmob-i
 ```objectivec
 @interface MyViewController : UIViewController <HotmobManagerDelegate>  
 ```
-3.) In `- (void)viewWillAppear:`, Create an instance of HotmobManager.  
+3.) In `- (void)viewDidLoad`, Create an instance of HotmobManager.  
 ```objectivec
 self.hotmobBanner = [HotmobManager getBanner:self delegate:self identifier:@"identifier" adCode:@"hotmob_adcode" size:CGRectMake(0, 0, self.view.frame.size.width, 50)];  
 ```
@@ -28,7 +28,13 @@ For `adCode`, please contact Hotmob to obtain suitable ad code.
 ```objectivec
 [self.view addSubview:self.hotmobBanner];  
 ```
-5.) You can build the project and test whether the banner can be shown properly.
+
+5.) In `- (void)viewWillAppear:(BOOL)animated`, Set the viewController to HotmobManager.
+```objectivec
+[HotmobManager setCurrentViewController:self];
+``` 
+
+6.) You can build the project and test whether the banner can be shown properly.
 
 # Handle Dynamic Banner
 For handling dynamic banner, you should implement the following delegate methods:
@@ -71,6 +77,17 @@ Usage:
 ```
 
 For `didLoadFailed:` integration in Table View and Composer View, please refer to the FAQ.
+
+4.) `willHideBanner:` - This function will be called when the banner will hide immediately.
+Tha application should adjust the user interface to handle hiding banner.  
+Usage:
+```objectivec
+- (void)willHideBanner:(id)obj {
+    // Add your implementation here.
+}
+```
+
+For `willHideBanner:` integration in Table View and Composer View, please refer to the FAQ.
 
 # Ads Reloading
 Hotmob SDK handles banner reload for the following situation:
