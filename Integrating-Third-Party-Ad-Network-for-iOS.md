@@ -104,7 +104,7 @@ In order to avoid sound overlapping, you should add the following handlings:
 ```objectivec
     [[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(hotmobBannerReadyChangeSoundSettings:) name:HotmobBannerReadyChangeSoundSettingsNotification object:nil];
 ```
-The parameter `HotmobBannerReadyChangeSoundSettingsNotification` can be found in either `HotmobCustomEventBanner` or `HotmobCustomEventInterstitial`.
+The parameter `HotmobBannerReadyChangeSoundSettingsNotification` can be found in either `HotmobCustomEventBanner` or `HotmobCustomEventInterstitial`. 
 2. Create a method for your sound handling:
 ```objectivec
 - (void)hotmobBannerReadyChangeSoundSettings:(NSNotification *)notification
