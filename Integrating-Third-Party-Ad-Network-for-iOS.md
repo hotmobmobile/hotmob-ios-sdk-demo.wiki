@@ -95,6 +95,29 @@ Code Fragment:
     [_bannerView loadRequest:[DFPRequest request]];
 ```
 
+# Avoiding Audio Source Overlapping with Hotmob Video Ads
+Hotmob can serve Native Video Ads through Google Mediation, which can play the Video Ads with sound playing. When there is other audio source playing sound, the sounds from Native Video Ads and the audio source will be overlapped if there is no additional handling.
+
+In order to avoid sound overlapping, you should add the following handlings:
+
+1. Create an observer in NSNotificationCenter to receive broadcasting from Hotmob Video Ads:
+```objectivec
+    [[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(hotmobBannerReadyChangeSoundSettings:) name:HotmobBannerReadyChangeSoundSettingsNotification object:nil];
+```
+The parameter `HotmobBannerReadyChangeSoundSettingsNotification` can be found in either `HotmobCustomEventBanner` or `HotmobCustomEventInterstitial`.
+
+2. Create a method for your sound handling:
+```objectivec
+- (void)hotmobBannerReadyChangeSoundSettings:(NSNotification *)notification
+{
+    if ([notification.object boolValue]) {
+        // Add handling when Hotmob Video Ads is mute.
+    } else {
+        // Add handling when Hotmob Video Ads is unmute.
+    }
+}
+```
+
 # Best Practice
 Every app developers should ensure that the Hotmob Banner and Popup must match the following requirements:
 
