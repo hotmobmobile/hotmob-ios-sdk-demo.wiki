@@ -7,7 +7,7 @@ Here are the basic integration steps:
 3. Create and enable banner and/or popup ads.  
 
 # Download the Hotmob iOS SDK
-The current version of the SDK is v4.0.  
+The current version of the SDK is v4.1.  
 Download the latest SDK [here](https://github.com/hotmobmobile/hotmob-ios-sdk/archive/master.zip).
 
 # Integrate the Hotmob iOS SDK
