@@ -8,7 +8,7 @@ Here are the basic integration steps:
 
 # Download the Hotmob iOS SDK
 The current version of the SDK is v4.0.  
-Download the latest SDK [here](https://github.com/hotmobmobile/hotmob-ios-sdk/archive/master.zip).
+Download the latest SDK [here](https://github.com/chiuhotmob/hotmob-ios-sdk/archive/master.zip).
 
 # Integrate the Hotmob iOS SDK
 1. Import the SDK into Xcode  
