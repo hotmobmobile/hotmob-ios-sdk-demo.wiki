@@ -11,7 +11,7 @@ You can get the sample code from [here](https://github.com/hotmobmobile/hotmob-i
 # Basic Integration
 1.) At the top of the App Delegate Header File, import HotmobManager.h.  
 ```objectivec
-#import "HotMobBanner.h"
+#import "HotmobManager.h"
 ```
 2.) In `application:didFinishLaunchingWithOptions:`, add the following codes.  
 ```objectivec
