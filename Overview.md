@@ -108,3 +108,9 @@ Calls if In-App browser was closed.
 - (void)hotmobBanner:(id)obj isReadyChangeSoundSettings:(BOOL)isSoundEnable;
 ```
 Calls if Hotmob SDK need to change sound settings.
+
+```objectivec
+- (void)hotmobBanner:(id)obj isChangeToFullscreenMode:(BOOL)isChangeToFullscreenMode;
+```
+Calls if Hotmob SDK video content will change to full-screen mode. 
+Suggest to pause another video content or audio streaming when Hotmob video content is playing on full-screen mode.
