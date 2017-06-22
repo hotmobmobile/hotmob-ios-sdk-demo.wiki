@@ -109,8 +109,11 @@ Calls if In-App browser was closed.
 ```
 Calls if Hotmob SDK need to change sound settings.
 
+## Deprecated in v.4.2.0 release 
+
 ```objectivec
 - (void)hotmobBanner:(id)obj isChangeToFullscreenMode:(BOOL)isChangeToFullscreenMode;
 ```
+
 Calls if Hotmob SDK video content will change to full-screen mode. 
-Suggest to pause another video content or audio streaming when Hotmob video content is playing on full-screen mode.
+Suggest pausing another video content or audio streaming when Hotmob video content is playing on full-screen mode.
