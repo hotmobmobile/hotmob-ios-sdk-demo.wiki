@@ -1,3 +1,73 @@
+# To Handle the iPhone X Layout visible area and the Hotmob Banner display issue.
+
+Apple has released the new Human Interface Guidelines for iPhone X an iOS 11. With the iPhone X, this new device layout affects the current Bottom Banner and Interstitial (Popup) on your app.
+
+According to the new design guideline (see link below), all content would be suggested to stay in the "safe area" which is approximately 34 points above the bottom in portrait mode. Details refer to the link below:
+
+https://developer.apple.com/ios/human-interface-guidelines/overview/iphone-x/
+
+If your app using Auto Layout to place the Bottom Banner may not be affected during out testing.
+
+For the Bottom banner, the banner will contain 34-pixel margin which adds by the system level and caused by the 
+Safe Area. [Safe Area of Xcode 9](https://stackoverflow.com/a/45334411)
+
+Please refer to the sample code as below to handle the safe area issue on iPhone X which will release at early Nov 2017.
+
+1.) Handle the safe area offset in didShowBanner:, didHideBanner: and didResizeBanner: callback.
+```objc
+- (void)didShowBanner:(id)obj
+{
+    NSLog(@"%@ - didShowBanner : %@",NSStringFromClass([self class]), obj);
+    
+    int offset = 0;
+    if (@available(iOS 11.0, *)) {
+        UIEdgeInsets newSafeArea = self.view.safeAreaInsets;
+        offset = newSafeArea.bottom;
+    }
+    
+    self.bannerView = obj;
+    self.bannerView.frame = CGRectMake(0, CGRectGetHeight(self.view.frame) - CGRectGetHeight(self.bannerView.frame) - offset, CGRectGetWidth(self.bannerView.frame), CGRectGetHeight(self.bannerView.frame));
+    
+    self.tableView.frame = CGRectMake(0, 0, self.view.frame.size.width, self.view.frame.size.height - self.bannerView.frame.size.height - offset);
+    [self.view addSubview:self.bannerView];
+}
+
+...
+
+- (void)didHideBanner:(id)obj{
+    NSLog(@"%@ - didHideBanner : %@",NSStringFromClass([self class]), obj);
+    UIView *view = obj;
+    
+    int offset = 0;
+    if (@available(iOS 11.0, *)) {
+        UIEdgeInsets newSafeArea = self.view.safeAreaInsets;
+        offset = newSafeArea.bottom;
+    }
+    
+    self.bannerView.frame = CGRectMake(0, CGRectGetHeight(self.view.frame) - CGRectGetHeight(view.frame) - offset, CGRectGetWidth(view.frame), CGRectGetHeight(view.frame));
+    
+    self.tableView.frame = CGRectMake(0, 0, self.view.frame.size.width, self.view.frame.size.height - view.frame.size.height - offset);
+}
+
+...
+
+- (void)willResizeBanner:(id)obj toRect:(CGRect)rect{
+    NSLog(@"%@ - willResizeBanner : %@",NSStringFromClass([self class]), obj);
+    UIView *view = obj;
+    
+    int offset = 0;
+    if (@available(iOS 11.0, *)) {
+        UIEdgeInsets newSafeArea = self.view.safeAreaInsets;
+        offset = newSafeArea.bottom;
+    }
+    
+    self.bannerView.frame = CGRectMake(0, CGRectGetHeight(self.view.frame) - CGRectGetHeight(view.frame) - offset, CGRectGetWidth(view.frame), CGRectGetHeight(view.frame));
+    
+    self.tableView.frame = CGRectMake(0, 0, self.view.frame.size.width, self.view.frame.size.height - view.frame.size.height - offset);
+}
+
+```
+
 # Temporally to pause the Popup reload since the third-party account process suck as Facebook login.
 
 If your application is using the third party login solution like Facebook Login and the application will enter background and resumed when the logic process was finished.
