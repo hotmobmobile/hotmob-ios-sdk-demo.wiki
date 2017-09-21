@@ -62,7 +62,7 @@ After the order was changed to delivering state, you can see the result of media
     * Select network: Custom Event
     * Parameter: adCode=[adCode provided by Hotmob]
     * Label: [Leave blank]
-    * Class Name: HotmobDFPCustomEventInterstitial
+    * Class Name: HotmobCustomEventInterstitial
   * Orientation: Any
   * Custom fields: [Leave it empty]
   ![](http://support.hot-mob.com/docs/wp-content/uploads/2015/01/Screen-Shot-2015-01-06-at-5.11.07-pm.png)
