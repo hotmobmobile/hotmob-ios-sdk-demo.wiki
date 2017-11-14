@@ -141,3 +141,13 @@ If affiliate application cannot add “View controller-based status bar appearan
 @end
 ```
 
+# To mute the video banner by notification
+Our SDK will observe this key to trigger the action to mute video banner. And Affiliate should call.
+```objc
+
+- (void)muteVideoBanner{
+    [[NSNotificationCenter defaultCenter] postNotificationName:@"kHotmobVideoAdsBannerShouldMuteNotification" object:nil];
+}
+
+```
+
