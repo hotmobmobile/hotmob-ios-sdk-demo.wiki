@@ -13,7 +13,7 @@ You can get the sample code from [here](https://github.com/hotmobmobile/hotmob-i
 ```objectivec
 #import "HotmobManager.h"  
 ```
-2.) At the Header file, declare the HotMobBannerDelegate protocol.  
+2.) At the Header file, declare the HotmobManagerDelegate protocol.  
 ```objectivec
 @interface MyViewController : UIViewController <HotmobManagerDelegate>  
 ```
