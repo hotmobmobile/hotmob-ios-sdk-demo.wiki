@@ -1,17 +1,27 @@
-## Getting Started  
-  * [Getting Started](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Getting-Started)
+# Hotmob
+Mobile Advertising with Hotmob, the first and largest mobile ad network in Hong Kong, where monetizes the mobile taffic of the top ranked publishers into revenue and meanwhile connects advertisers to target audience effectively. Visit [http://www.hot-mob.com/](http://www.hot-mob.com/) for more details.
 
-## Overview 
-  * [SDK Life-Cycle](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Overview)
-  * [Delegate method](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Overview#delegate-method)
+## SDK v5
+The latest version of Hotmob iOS SDK, includes a bunch of bug fixes, performance improvements and error handling.
 
-## Integrating the Hotmob SDK  
-  * [Integrating Banner](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Banner)
-  * [Integrating Popup](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Popup)
-  * [Integrating Native Video Ad](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Native-Video-Ads)
+Starting from v5.1.0, SDK APIs are changed and no longer support the usage of **HotmobManager** and **HotmobHandler**. Please follow the new integration guide to update SDK.
+
+### Compatibility
+* Minimum: iOS 8. (Only operate on iOS 11 or above)
+* Fully Tested: iOS 13.1
+
+### Integration
+* [Installation]()
+* [Basic Usage]()
+
+## SDK v4 
+* [Getting Started](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Getting-Started)
+* [SDK Life-Cycle](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Overview)
+* [Delegate method](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Overview#delegate-method)
+* [Integrating Banner](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Banner)
+* [Integrating Popup](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Popup)
+* [Integrating Native Video Ad](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Native-Video-Ads)
+* [FAQ](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/FAQ)
 
 ## Integrating with Third Party Networks  
-  * [Integrating Banner and Popup Third Party Ad Networks](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Third-Party-Ad-Network-for-iOS)
-
-## FAQ  
-  * [FAQ](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/FAQ)
+* [Integrating Banner and Popup Third Party Ad Networks](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Third-Party-Ad-Network-for-iOS)
