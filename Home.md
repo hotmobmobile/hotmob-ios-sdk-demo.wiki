@@ -9,10 +9,15 @@ Starting from v5.1.0, SDK APIs are changed and no longer support the usage of **
 ### Compatibility
 * Minimum: iOS 8. (Only operate on iOS 11 or above)
 * Fully Tested: iOS 13.1
+* Swift 4
+* Xcode 10.2+
 
 ### Integration
-* [Installation]()
-* [Basic Usage]()
+* [Installation](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Installation-v5)
+* [Basic Usage](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Basic-Usage-v5)
+  * [Interstitial](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Basic-Usage-v5#interstitial)
+  * [Banner](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Basic-Usage-v5#banner)
+  * [Delegate](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Basic-Usage-v5#hotmobcontroller-delegate-protocol)
 
 ## SDK v4 
 * [Getting Started](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Getting-Started)
