@@ -1,0 +1,1 @@
+Hotmob SDK Location Module is a passive feature that will only run when location permission is granted. There will be no location information received in Hotmob server if there is no permission.
