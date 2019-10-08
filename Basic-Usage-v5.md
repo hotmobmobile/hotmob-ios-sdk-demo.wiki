@@ -33,8 +33,11 @@ Hotmob Interstitial will show automatically after successful ad request. The sam
 ### Create a Banner
 Create a Banner instance and add it to view:
 ```swift
-let banner = HotmobController(type: .Banner, identifier: "IDENTIFIER", adCode: "ADCODE")
-self.adContainerView.addSubview(banner.displayView())
+var banner: HotmobController? = nil
+override func viewDidLoad() {
+    banner = HotmobController(type: .Banner, identifier: "IDENTIFIER", adCode: "ADCODE")
+    self.adContainerView.addSubview(banner?.displayView())
+}
 ```
 It is required to set a unique identifier for all Banner for better control of each instance. You can change the ad code of the Banner anytime before calling an ad request.
 
