@@ -10,7 +10,8 @@ HotmobReloadManager.sharedInstance.setResumeInterstitial(controller: interstitia
 // self.bannerView = con.returnDisplayView()
 // self.adContainerView.addSubview(self.bannerView!)
 let banner = HotmobController(type: .Banner, identifier: "IDENTIFIER", adCode: "ADCODE")
-self.adContainerView.addSubview(banner.displayView())
+self.adContainerView.addSubview(banner.displayView())   // OR adding to ReloadManager as below:
+HotmobReloadManager.sharedInstance.addBanner(controller: banner, viewController: self)
 
 // Delegate
 // func didLoadBanner(_ banner: UIView){}
