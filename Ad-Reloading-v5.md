@@ -54,5 +54,7 @@ override func viewWillAppear(_ animated: Bool) {
 ### Destroy Banner in a ViewController
 You can destroy all Banners that is assigned to a ViewController by calling this:
 ```swift
-HotmobReloadManager.sharedInstance.removeViewController(viewController: self)
+deinit {
+    HotmobReloadManager.sharedInstance.removeViewController(viewController: self)
+}
 ```
