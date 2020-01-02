@@ -24,6 +24,27 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 }
 ```
 
+### Google Ad SDK (after 5.2.0)
+Starting from 5.2.0 HotmobSDK supports showing Google ads within Hotmob ad lifecycle, add the following parameter into the plist.
+```xml
+<key>GADApplicationIdentifier</key>
+<string>ca-app-pub-3940256099942544~1458002511</string>
+```
+
+And add `GADMobileAds.sharedInstance().start(completionHandler: nil)` in the AppDelegate to initialize Google Ad SDK.
+```swift
+import GoogleMobileAds
+
+@UIApplicationMain
+class AppDelegate: UIResponder, UIApplicationDelegate, SWRevealViewControllerDelegate {
+    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
+        HotmobiOSSDK.startSDK()
+        GADMobileAds.sharedInstance().start(completionHandler: nil)
+        ...
+    }
+}
+```
+
 ## Cocoapod Dependencies
 HotmobSDK depends on the following libraries:
 ```groovy
@@ -35,5 +56,6 @@ s.dependency 'ObjectMapper', '~> 3.4'
 s.dependency 'SwiftyJSON'
 s.dependency 'SWRevealViewController', '2.3.0'
 s.dependency 'RxWebKit', '~> 1.0'
+s.dependency 'Google-Mobile-Ads-SDK'
 ```
 Please inform us if there is any conflict or compatibility problems.
