@@ -12,7 +12,7 @@
 * [Migrate from beta v5.0](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Migrate-from-beta-v5.0)
 
 ###### Hotmob iOS SDK v4
-* [Getting Started](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Getting-Started)**<br/>
+* [Getting Started](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Getting-Started)<br/>
 * [SDK Life-cycle](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Overview#life-cycle)
 * [Delegate method](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Overview#delegate-method)
 * [Integrating Banner](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Integrating-Banner)
