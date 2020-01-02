@@ -27,9 +27,10 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 ### Google Ad SDK (after 5.2.0)
 Starting from 5.2.0 HotmobSDK supports showing Google ads within Hotmob ad lifecycle, add the following parameter into the plist.
 ```xml
-<key>GADApplicationIdentifier</key>
-<string>ca-app-pub-3940256099942544~1458002511</string>
+<key>GADIsAdManagerApp</key>
+<true/>
 ```
+Or if you are using Admob, just keep your `GADApplicationIdentifier` without adding `GADIsAdManagerApp`.
 
 And add `GADMobileAds.sharedInstance().start(completionHandler: nil)` in the AppDelegate to initialize Google Ad SDK.
 ```swift
