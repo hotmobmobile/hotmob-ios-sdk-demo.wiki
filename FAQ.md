@@ -1,3 +1,6 @@
+# Build failed with error "Multiple commands produce ..."
+This is a known issue since HotmobSDK includes Google Ad SDK in 5.2.0. Please go to "Workspace Settings" and change "Build System" to `Legacy Build System`. If you cannot use the legacy one, please contact us.
+
 # To Handle the iPhone X Layout visible area and the Hotmob Banner display issue.
 
 Apple has released the new Human Interface Guidelines for iPhone X an iOS 11. With the iPhone X, this new device layout affects the current Bottom Banner and Interstitial (Popup) on your app.
