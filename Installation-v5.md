@@ -60,3 +60,10 @@ s.dependency 'RxWebKit', '~> 1.0'
 s.dependency 'Google-Mobile-Ads-SDK'
 ```
 Please inform us if there is any conflict or compatibility problems.
+
+### Known Dependency Issue
+#### Compiling for iOS 8.0, but module 'Alamofire' has a minimum deployment target of iOS 10.0...
+Hotmob SDK only support Alamofire v4 to compatible with iOS 8, please add the following line in pod file to avoid Alamofire v5
+```groovy
+pod 'Alamofire', '~> 4.9.1'
+```
