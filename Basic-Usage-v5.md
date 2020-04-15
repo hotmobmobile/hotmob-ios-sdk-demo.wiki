@@ -76,7 +76,7 @@ HotmobControllerDelegate {
     public func videoAdDidUnmute(_ ad: HotmobController) {}
     public func adDidResize(_ ad: HotmobController) {}
     
-    public func deepLinkDidClick(_ url: String) {}
+    public func deepLinkDidClick(_ ad: HotmobController, _ url: String) {}
 }
 ```
 Recommend to adjust the size of view containing the Banner when:
