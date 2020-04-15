@@ -109,3 +109,12 @@ func deepLinkDidClick(_ ad: HotmobController, _ url: String) {
 }
 ```
 [Here]() is an example showing the events to be handled in a `ViewController`.
+
+## Resume Interstitial
+
+Set Resume Interstitial back when the loading page / splash screen is finished.
+Set `loadNow` to `false` to ensure `HotmobReloadManager` show Interstitial only when resume app.
+```swift
+let popup = HotmobController(type: .Interstitial, identifier: "IDENTIFIER", adCode: "ADCODE")
+HotmobReloadManager.sharedInstance.setResumeInterstitial(controller: popup, loadNow: false)
+```
