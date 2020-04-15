@@ -108,7 +108,7 @@ func deepLinkDidClick(_ ad: HotmobController, _ url: String) {
     deepLinkUrl = url
 }
 ```
-[Here]() is an example showing the events to be handled in a `ViewController`.
+[Here](https://github.com/hotmobmobile/hotmob-ios-sdk/blob/master/Swift/HotmobPreloadDemo/HotmobReloadDemo/Classes/HMSplashViewController.swift) is an example showing the events to be handled in a `ViewController`.
 
 ## Resume Interstitial
 
