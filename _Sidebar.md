@@ -6,7 +6,7 @@
   * [Delegate](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Basic-Usage-v5#hotmobcontroller-delegate-protocol)
 * [Ad Lifecycle](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Ad-Lifecycle-v5)
 * [Ad Reloading](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Ad-Reloading-v5)
-  * [Google Adaptation]https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Ad-Reloading-v5#google-adaptation
+  * [Google Adaptation](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Ad-Reloading-v5#google-adaptation)
 * [Data Collection](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Data-Collection-v5)
 * [Location Collection](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Location-Collection-v5)
 * [Migrate from v4 to v5](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Migrate-from-v4-to-v5)
