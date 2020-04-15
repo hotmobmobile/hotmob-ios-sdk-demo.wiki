@@ -12,7 +12,7 @@ The followings are guidelines to implement ad reloading if you required to use `
 Hotmob SDK **HotmobReloadManager** is designed for helping application developers to do Banner and Interstitial reloading easily.
 
 ### Resume Interstitial
-A Resume Interstitial is required to show on every application launch and resume from background. Besides calling the Interstitial on your own, you can pass the Interstitial to **HotmobReloadManager** in AppDelgate.
+A Resume Interstitial is required to show on every application launch and resume from background. Besides calling the Interstitial on your own, you can pass the Interstitial to `HotmobReloadManager` in AppDelgate.
 ```swift
 let interstitial = HotmobController(type: .Interstitial, identifier: "IDENTIFIER", adCode: "ADCODE")
 HotmobReloadManager.sharedInstance.setResumeInterstitial(controller: interstitial)
@@ -58,3 +58,54 @@ deinit {
     HotmobReloadManager.sharedInstance.removeViewController(viewController: self)
 }
 ```
+
+# Google Adaptation
+The above reload scenario does not comply with Google Interstitial restrictions. Another Interstitial reloading flow is needed to be implemented in order to support showing Google ads on Interstitials.
+
+## Launch App with Preloading
+
+Remove Resume Interstitial settings and add the following code to disable `HotmobReloadManager` from handling Launch App Interstitial in AppDelgate.
+```swift
+// let interstitial = HotmobController(type: .Interstitial, identifier: "IDENTIFIER", adCode: "ADCODE")
+// HotmobReloadManager.sharedInstance.setResumeInterstitial(controller: interstitial)
+HotmobReloadManager.sharedInstance.doNotHandleLaunchAppInterstitial()
+```
+
+Implement Interstitial show in your app's loading page / splash screen.
+
+Create an Interstitial without auto showing
+```swift
+var popup: HotmobController = HotmobController(type: .Interstitial, identifier: "IDENTIFIER", adCode: "ADCODE", autoShow: false)
+```
+Call `loadAd()` when the loading page / splash screen is showing.
+
+Check the Interstitial status when loading of app resources is done.
+* If it is `.Loaded`, call `show()` to display the ad.
+* If it is `.Fail`, jump to main content page directly as no ad is going to show.
+* If it is `.Loading`, wait for the Interstitial loaded.
+
+Listen to the following Interstitial delegate:
+```swift
+func adDidStartLoading(_ ad: HotmobController) {}
+func adDidLoad(_ ad: HotmobController) {
+    // Check for app resources loading status before showing the Interstitial
+}
+func noAd(_ ad: HotmobController) {
+    // Check for app resources loading status before going to main content page
+}
+func adDidShow(_ ad: HotmobController) {}
+func adDidHide(_ ad: HotmobController) {
+    // Go to main content page
+    // If your app support Hotmob Internal Ad, go to the saved deep link address instead of normal main page
+}
+func adDidClick(_ ad: HotmobController) {}
+func videoAdDidMute(_ ad: HotmobController) {}
+func videoAdDidUnmute(_ ad: HotmobController) {}
+func adDidResize(_ ad: HotmobController) {}
+
+func deepLinkDidClick(_ ad: HotmobController, _ url: String) {
+    // If your app support Hotmob Internal Ad, handle the deep link by saving the address first
+    deepLinkUrl = url
+}
+```
+[Here]() is an example showing the events to be handled in a `ViewController`.
