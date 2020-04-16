@@ -59,7 +59,7 @@ deinit {
 }
 ```
 
-# Google Adaptation
+# Google AdEx Adaption
 The above reload scenario does not comply with Google Interstitial restrictions. Another Interstitial reloading flow is needed to be implemented in order to support showing Google ads on Interstitials.
 
 ## Launch App with Preloading
