@@ -64,11 +64,10 @@ The above reload scenario does not comply with Google Interstitial restrictions.
 
 ## Launch App with Preloading
 
-Remove Resume Interstitial settings and add the following code to disable `HotmobReloadManager` from handling Launch App Interstitial in AppDelgate.
+Remove Resume Interstitial settings in AppDelegate.
 ```swift
 // let interstitial = HotmobController(type: .Interstitial, identifier: "IDENTIFIER", adCode: "ADCODE")
 // HotmobReloadManager.sharedInstance.setResumeInterstitial(controller: interstitial)
-HotmobReloadManager.sharedInstance.doNotHandleLaunchAppInterstitial()
 ```
 
 Implement Interstitial show in your app's loading page / splash screen.
