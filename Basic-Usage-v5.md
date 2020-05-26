@@ -25,6 +25,8 @@ class AppDelegate {
 If you need to load an interstitial, call `loadAd()` to load an Interstitial:
 ```swift
 interstitial.loadAd()
+// or
+interstitial.loadAd(allowGoogleCreative: false) // to avoid getting Google Ad in this call
 ```
 Hotmob Interstitial will show automatically after successful ad request. The same Interstitial cannot be loaded again before it is closed by user.
 
