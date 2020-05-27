@@ -50,14 +50,14 @@ This is a known issue since HotmobSDK includes Google Ad SDK in 5.2.0. Please go
 HotmobSDK depends on the following libraries:
 ```groovy
 s.dependency 'Alamofire'
-s.dependency 'RxSwift', '~> 5.0'
-s.dependency 'RxCocoa', '~> 5.0'
+s.dependency 'RxSwift', '~> 5'   // tested 5.1.1
+s.dependency 'RxCocoa', '~> 5'   // tested 5.1.1
 s.dependency 'RxDataSources', '~> 4.0'
 s.dependency 'ObjectMapper', '~> 3.4'
 s.dependency 'SwiftyJSON'
 s.dependency 'SWRevealViewController', '2.3.0'
 s.dependency 'RxWebKit', '~> 1.0'
-s.dependency 'Google-Mobile-Ads-SDK'
+s.dependency 'Google-Mobile-Ads-SDK', '~> 7.55'
 ```
 Please inform us if there is any conflict or compatibility problems.
 
