@@ -49,21 +49,14 @@ This is a known issue since HotmobSDK includes Google Ad SDK in 5.2.0. Please go
 ## Cocoapod Dependencies
 HotmobSDK depends on the following libraries:
 ```groovy
-s.dependency 'Alamofire'
-s.dependency 'RxSwift', '~> 5'   // tested 5.1.1
-s.dependency 'RxCocoa', '~> 5'   // tested 5.1.1
+s.dependency 'Alamofire', '~> 5'
+s.dependency 'RxSwift', '~> 5'
+s.dependency 'RxCocoa', '~> 5'
 s.dependency 'RxDataSources', '~> 4.0'
 s.dependency 'ObjectMapper', '~> 3.4'
 s.dependency 'SwiftyJSON'
 s.dependency 'SWRevealViewController', '2.3.0'
 s.dependency 'RxWebKit', '~> 1.0'
-s.dependency 'Google-Mobile-Ads-SDK', '~> 7.55'
+s.dependency 'Google-Mobile-Ads-SDK', '~> 7.65'
 ```
 Please inform us if there is any conflict or compatibility problems.
-
-### Known Dependency Issue
-#### Compiling for iOS 8.0, but module 'Alamofire' has a minimum deployment target of iOS 10.0...
-Hotmob SDK only support Alamofire v4 to compatible with iOS 8, please add the following line in pod file to avoid Alamofire v5
-```groovy
-pod 'Alamofire', '~> 4.9.1'
-```
