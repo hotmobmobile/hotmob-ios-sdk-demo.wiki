@@ -60,3 +60,21 @@ s.dependency 'RxWebKit', '~> 1.0'
 s.dependency 'Google-Mobile-Ads-SDK', '~> 7.65'
 ```
 Please inform us if there is any conflict or compatibility problems.
+
+## Request App Tracking Transparency authorization
+Starting from iOS 14, it is required for applications to request user for accessing IDFA. 
+
+1. Update your `Info.plist` to add the `NSUserTrackingUsageDescription` key with a custom message describing your usage. Below is an example description text:
+```xml
+<key>NSUserTrackingUsageDescription</key>
+<string>ANY MESSAGE HERE</string>
+```
+2. Present the authorization request.
+```swift
+if #available(iOS 14, *) {
+    ATTrackingManager.requestTrackingAuthorization(completionHandler: { status in
+        // custom code here
+    })
+}
+```
+Hotmob SDK will check for the availability of IDFA automatically behind the scene. It is recommended to request for the permission as soon as possible.
