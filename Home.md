@@ -7,7 +7,7 @@ The latest version of Hotmob iOS SDK, includes a bunch of bug fixes, performance
 Starting from v5.1.0, SDK APIs are changed and no longer support the usage of **HotmobManager** and **HotmobHandler**. Please follow the new integration guide to update SDK.
 
 ### Latest Version
-**5.3.2**
+**5.3.3**
 
 ### Compatibility
 * Minimum: iOS 10. (Only operate on iOS 11 or above)
