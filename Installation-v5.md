@@ -57,7 +57,7 @@ s.dependency 'ObjectMapper', '~> 3.4'
 s.dependency 'SwiftyJSON'
 s.dependency 'SWRevealViewController', '2.3.0'
 s.dependency 'RxWebKit', '~> 1.0'
-s.dependency 'Google-Mobile-Ads-SDK', '~> 7.65'
+s.dependency 'Google-Mobile-Ads-SDK', '~> 7.69'
 ```
 Please inform us if there is any conflict or compatibility problems.
 
