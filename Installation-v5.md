@@ -46,6 +46,8 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 ### Build failed with error "Multiple commands produce ..."
 This is a known issue since HotmobSDK includes Google Ad SDK in 5.2.0. Please go to "Workspace Settings" and change "Build System" to `Legacy Build System`. If you cannot use the legacy one, please contact us.
 
+**This issue should be fixed in SDK v5.4.0.**
+
 ## Cocoapod Dependencies
 HotmobSDK depends on the following libraries:
 ```groovy
@@ -57,7 +59,7 @@ s.dependency 'ObjectMapper', '~> 3.4'
 s.dependency 'SwiftyJSON'
 s.dependency 'SWRevealViewController', '2.3.0'
 s.dependency 'RxWebKit', '~> 1.0'
-s.dependency 'Google-Mobile-Ads-SDK', '~> 7.69'
+s.dependency 'Google-Mobile-Ads-SDK', '~> 8.3'
 ```
 Please inform us if there is any conflict or compatibility problems.
 
