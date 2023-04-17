@@ -47,6 +47,23 @@ _**It is recommended to insert Banners to each individual page instead of using 
 
 _**The latter breaks SDK's reload handling and you will need to implement Banner reload logic on your own. It is hard to maintain the code and Hotmob Technical Team cannot provide any useful support on your own code.**_
 
+For supporting interactive ads, you need to add the GestureRecognizer to the banner as below;
+```
+override func viewDidLoad() {
+    banner = HotmobController(type: .Banner, identifier: "IDENTIFIER", adCode: "ADCODE")
+    self.adContainerView.addSubview(banner?.displayView())
+    let panGestureRecognizer = UIPanGestureRecognizer(target: self, action: #selector(didPan(_:)))
+    banner?.displayView().addGestureRecognizer(panGestureRecognizer)
+}
+```
+ 
+And add action method to the parent view to prevent scrolling when gesturing the interactive ad
+```
+@objc private func didPan(_ panGesture: UIPanGestureRecognizer) {
+     self.scrollView.isScrollEnabled = panGesture.state != .began && panGesture.state != .changed
+}
+```
+
 ### Load a Banner
 By default, Hotmob Banner shall control ad loading and showing itself. There is no need to do the followings.
 
