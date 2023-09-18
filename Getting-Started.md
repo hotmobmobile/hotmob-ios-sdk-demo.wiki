@@ -7,7 +7,7 @@ Here are the basic integration steps:
 3. Create and enable banner and/or popup ads.  
 
 # Download the Hotmob iOS SDK
-The current version of the SDK is v4.4.0
+The current version of the SDK is v6.0.0
 Download the latest SDK [here](https://github.com/hotmobmobile/hotmob-ios-sdk/archive/master.zip).
 
 # Integrate the Hotmob iOS SDK
@@ -17,7 +17,7 @@ Download the latest SDK [here](https://github.com/hotmobmobile/hotmob-ios-sdk/ar
   * You will see the following files were imported into your project.  
 2. In “Info” tab, add “View controller-based status bar appearance” key, set the type to “Boolean”, and set the value to “NO”.  
 3. In "Build Settings", add `-ObjC` into "Other Linker Flags".  
-![](http://wap.hot-mob.com/githubimg/screencap_other_linker_flags.png)  
+  ![](http://wap.hot-mob.com/githubimg/screencap_other_linker_flags.png)  
 
 
 # Settings for Non-ARC projects
@@ -26,8 +26,8 @@ Hotmob iOS SDK only supports projects with Automatic Reference Counting (ARC).
 If your mobile application does not support ARC, you should enable ARC.  
 
 1. In "Build Settings", set the value to "NO" for "Objective-C Automatic Reference Counting".  
-![](http://wap.hot-mob.com/githubimg/image017.png)  
+  ![](http://wap.hot-mob.com/githubimg/image017.png)  
 2. If your application contains file does not support ARC, add `-fno-objc-arc` to those files.  
   * In "Build Phases", choose "Compile Sources".  
   * Double click on the files does not support ARC. Add `-fno-objc-arc` in the dialog.  
-  ![](http://wap.hot-mob.com/githubimg/image018.png)
+    ![](http://wap.hot-mob.com/githubimg/image018.png)

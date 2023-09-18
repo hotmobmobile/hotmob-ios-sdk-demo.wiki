@@ -1,4 +1,10 @@
+###### Hotmob iOS SDK beta v6
+
+- [Installation](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6)
+- [Migrate from v5 to beta v6](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Migrate-from-v5-to-v6)
+
 ###### Hotmob iOS SDK v5
+
 * [Installation](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v5)
 * [Basic Usage](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v5)
   * [Interstitial](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v5#interstitial)

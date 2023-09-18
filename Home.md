@@ -1,21 +1,31 @@
 # Hotmob
 Mobile Advertising with Hotmob, the first and largest mobile ad network in Hong Kong, where monetizes the mobile taffic of the top ranked publishers into revenue and meanwhile connects advertisers to target audience effectively. Visit [http://www.hot-mob.com/](http://www.hot-mob.com/) for more details.
 
-## SDK v5
+## SDK v6 beta
 The latest version of Hotmob iOS SDK, includes a bunch of bug fixes, performance improvements and error handling.
 
 Starting from v5.1.0, SDK APIs are changed and no longer support the usage of **HotmobManager** and **HotmobHandler**. Please follow the new integration guide to update SDK.
 
 ### Latest Version
-**5.4.0**
+**6.0.0**
 
 ### Compatibility
-* Minimum: iOS 10. (Only operate on iOS 11 or above)
-* Fully Tested: up to iOS 14
-* Swift 4.2
-* Xcode 12+
+* Minimum: iOS 12
+* Fully Tested: up to iOS 16
+* Swift 5
+* Xcode 14+
 
 ### Integration
+
+## SDK v6 beta
+
+- [Installation](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6)
+- [Migrate from v5](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Migrate-from-v5-to-v6)
+
+
+
+## SDK v5
+
 * [Installation](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v5)
 * [Basic Usage](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v5)
   * [Interstitial](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v5#interstitial)
