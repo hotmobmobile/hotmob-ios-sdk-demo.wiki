@@ -19,7 +19,7 @@ class AppDelegate {
     }
 }
 ```
-> See more for Hotmob SDK auto-reload function for resume Interstitial: [Auto Reload](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Ad-Reloading-v5).
+> See more for Hotmob SDK auto-reload function for resume Interstitial: [Auto Reload](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Ad-Reloading-v5).
 
 ### Load an Interstitial
 If you need to load an interstitial, call `loadAd()` to load an Interstitial:
@@ -72,7 +72,7 @@ If you need to load a banner, call loadAd() to load a Banner:
 banner.loadAd()
 ```
 Hotmob Banner will show automatically after successful ad request.
-> If you want to use Hotmob SDK auto-reload function for Banner reload, please read section [Auto Reload](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Ad-Reloading-v5).
+> If you want to use Hotmob SDK auto-reload function for Banner reload, please read section [Auto Reload](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Ad-Reloading-v5).
 
 ### Hide a Banner
 By default, Hotmob Banner shall control ad loading and showing itself. If you need to hide a Banner, call `hide()`:
