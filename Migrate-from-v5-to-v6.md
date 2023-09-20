@@ -11,7 +11,7 @@ SDK v6 Beta only upgraded target iOS version and plugins' version, there is no c
 
 Follow this guide to install the new SDK.
 
-[https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Installation-v6](https://github.com/hotmobmobile/hotmob-ios-sdk/wiki/Installation-v6
+[https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6)
 
 #### For integration with latest Google Mobile Ads SDK, update the params as the following
 
