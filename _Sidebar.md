@@ -1,6 +1,7 @@
 ###### Hotmob iOS SDK beta v6
 
 - [Installation](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6)
+- [Installation without google ads sdk](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6-without-google)
 - [Migrate from v5 to beta v6](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Migrate-from-v5-to-v6)
 
 ###### Hotmob iOS SDK v5
