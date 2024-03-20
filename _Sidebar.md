@@ -1,28 +1,26 @@
 ###### Hotmob iOS SDK v6
 
-- [Installation](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6)
-
-
-- [Basic Usage](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v6)
-  - [Interstitial](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v6#interstitial)
-  - [Banner](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v6#banner)
-  - [Floating Banner](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v6#floating-banner)
-  - [Delegate](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v6#hotmobcontroller-delegate-protocol)
-- [Ad Lifecycle](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Ad-Lifecycle-v6)
-- [Ad Reloading](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Ad-Reloading-v6)
-  - [Google AdEx Adaption](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Ad-Reloading-v6#google-adex-adaption)
-  - [Interpage Ad](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Interpage-Ad)
-- [Data Collection](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Data-Collection-v6)
-- [Location Collection](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Location-Collection-v6)
-- [Debugging](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Debugging)
-- [Migrate from v5](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Migrate-from-v5-to-v6)
-- [Migrate from beta v6](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Migrate-from-beta-to-v6)
+* [Installation](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6)
+* [Basic Usage](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v6)
+  * [Interstitial](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v6#interstitial)
+  * [Banner](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v6#banner)
+  * [Floating Banner](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v6#floating-banner)
+  * [Delegate](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v6#hotmobcontroller-delegate-protocol)
+* [Ad Lifecycle](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Ad-Lifecycle-v6)
+* [Ad Reloading](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Ad-Reloading-v6)
+  * [Google AdEx Adaption](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Ad-Reloading-v6#google-adex-adaption)
+  * [Interpage Ad](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Interpage-Ad)
+* [Data Collection](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Data-Collection-v6)
+* [Location Collection](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Location-Collection-v6)
+* [Debugging](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Debugging)
+* [Migrate from v5](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Migrate-from-v5-to-v6)
+* [Migrate from beta v6](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Migrate-from-beta-to-v6)
 
 ###### Hotmob iOS SDK beta v6
 
-- [Installation](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6)
-- [Installation without google ads sdk](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6-without-google)
-- [Migrate from v5 to beta v6](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Migrate-from-v5-to-v6)
+* [Installation](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6)
+* [Installation without google ads sdk](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6-without-google)
+* [Migrate from v5 to beta v6](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Migrate-from-v5-to-v6)
 
 ###### Hotmob iOS SDK v5
 
