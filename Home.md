@@ -1,26 +1,39 @@
 # Hotmob
 Mobile Advertising with Hotmob, the first and largest mobile ad network in Hong Kong, where monetizes the mobile taffic of the top ranked publishers into revenue and meanwhile connects advertisers to target audience effectively. Visit [http://www.hot-mob.com/](http://www.hot-mob.com/) for more details.
 
-## SDK v6 beta
+## SDK v6 
 The latest version of Hotmob iOS SDK, includes a bunch of bug fixes, performance improvements and error handling.
 
 Starting from v5.1.0, SDK APIs are changed and no longer support the usage of **HotmobManager** and **HotmobHandler**. Please follow the new integration guide to update SDK.
 
 ### Latest Version
-**6.0.0**
+**6.0.1**
 
 ### Compatibility
 * Minimum: iOS 12
-* Fully Tested: up to iOS 16
+* Fully Tested: up to iOS 17
 * Swift 5
 * Xcode 14+
 
 ### Integration
 
-## SDK v6 beta
+## SDK v6
 
 - [Installation](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6)
+- [Basic Usage](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v6)
+  - [Interstitial](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v6#interstitial)
+  - [Banner](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v6#banner)
+  - [Floating Banner](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v6#floating-banner)
+  - [Delegate](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v6#hotmobcontroller-delegate-protocol)
+- [Ad Lifecycle](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Ad-Lifecycle-v6)
+- [Ad Reloading](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Ad-Reloading-v6)
+  - [Google AdEx Adaption](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Ad-Reloading-v6#google-adex-adaption)
+  - [Interpage Ad](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Interpage-Ad)
+- [Data Collection](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Data-Collection-v6)
+- [Location Collection](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Location-Collection-v6)
+- [Debugging](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Debugging)
 - [Migrate from v5](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Migrate-from-v5-to-v6)
+- [Migrate from beta v6](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Migrate-from-beta-to-v6)
 
 
 

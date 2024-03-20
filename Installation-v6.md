@@ -84,3 +84,8 @@ if #available(iOS 14, *) {
 }
 ```
 Hotmob SDK will check for the availability of IDFA automatically behind the scene. It is recommended to request for the permission as soon as possible.
+
+## Privacy manifests
+
+Privacy manifests file is required in third-party SDK
+The file is in HotmobiOSSDK/PrivacyInfo.xcprivacy
