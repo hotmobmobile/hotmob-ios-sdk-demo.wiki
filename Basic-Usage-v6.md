@@ -93,7 +93,7 @@ override func viewDidLoad() {
     banner = HotmobController(type: .Floating, identifier: "IDENTIFIER", adCode: "ADCODE")
     banner.animated = false
     banner.containsInView = self.view
-    self.adContainerView.addSubview(banner?.displayView())
+    self.view.addSubview(banner?.displayView())
 }
 ```
 
