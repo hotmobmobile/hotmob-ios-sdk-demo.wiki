@@ -1,6 +1,7 @@
 ###### Hotmob iOS SDK v6
 
 * [Installation](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6)
+* [Installation without google ads sdk](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6-without-google)
 * [Basic Usage](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v6)
   * [Interstitial](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v6#interstitial)
   * [Banner](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Basic-Usage-v6#banner)
