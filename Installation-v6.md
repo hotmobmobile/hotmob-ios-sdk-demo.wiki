@@ -51,6 +51,17 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
     ...
 }
 ```
+Add `GADMobileAds.sharedInstance().applicationMuted = true` in the AppDelegate if you want the Google Ad to be muted.
+```swift
+import GoogleMobileAds
+...
+func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
+    HotmobiOSSDK.startSDK()
+    GADMobileAds.sharedInstance().start(completionHandler: nil)
+    GADMobileAds.sharedInstance().applicationMuted = true
+    ...
+}
+```
 
 ## Cocoapod Dependencies
 HotmobSDK depends on the following libraries:
