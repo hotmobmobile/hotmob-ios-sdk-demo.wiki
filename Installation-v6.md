@@ -52,6 +52,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 }
 ```
 Add `GADMobileAds.sharedInstance().applicationMuted = true` in the AppDelegate if you want the Google Ad to be muted.
+Ref.: https://developers.google.com/admob/ios/global-settings
 ```swift
 import GoogleMobileAds
 ...
