@@ -11,7 +11,7 @@ SDK v6.0.3 only upgraded target iOS version and Google Ads SDK version, there is
 
 Follow this guide to install the new SDK.
 
-[https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6.0.3)
+[https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6.0.3](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6.0.3)
 
 #### Google Ads SDK Syntax Update
 
