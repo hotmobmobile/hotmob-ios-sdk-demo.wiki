@@ -7,15 +7,20 @@ The latest version of Hotmob iOS SDK, includes a bunch of bug fixes, performance
 Starting from v5.1.0, SDK APIs are changed and no longer support the usage of **HotmobManager** and **HotmobHandler**. Please follow the new integration guide to update SDK.
 
 ### Latest Version
-**6.0.1**
+**6.0.3**
 
 ### Compatibility
-* Minimum: iOS 12
-* Fully Tested: up to iOS 17
+* Minimum: iOS 13
+* Fully Tested: up to iOS 26
 * Swift 5
-* Xcode 14+
+* Xcode 26+
 
 ### Integration
+
+## SDK v6.0.3
+
+- [Installation](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6.0.3)
+- [Migrate from v6](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Migrate-from-v6-to-v6.0.3)
 
 ## SDK v6
 
