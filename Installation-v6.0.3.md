@@ -41,13 +41,13 @@ For HotmobSDK supports showing Google ads within Hotmob ad lifecycle, add the fo
     </dict>
 </array>
 ```
-And add `GADMobileAds.sharedInstance().start(completionHandler: nil)` in the AppDelegate to initialize Google Ad SDK.
+And add `MobileAds.shared.start(completionHandler: nil)` in the AppDelegate to initialize Google Ad SDK.
 ```swift
 import GoogleMobileAds
 ...
 func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
     HotmobiOSSDK.startSDK()
-    GADMobileAds.sharedInstance().start(completionHandler: nil)
+    MobileAds.shared.start(completionHandler: nil)
     ...
 }
 ```
