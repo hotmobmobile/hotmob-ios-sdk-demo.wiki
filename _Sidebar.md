@@ -1,3 +1,7 @@
+###### Hotmob iOS SDK v6.0.4
+* [Installation](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6.0.4)
+* [Migrate from v6.0.3 to v6.0.4](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Migrate-from-v6.0.3-to-v6.0.4)
+
 ###### Hotmob iOS SDK v6.0.3
 * [Installation](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Installation-v6.0.3)
 * [Migrate from v6 to v6.0.3](https://github.com/hotmobmobile/hotmob-ios-sdk-demo/wiki/Migrate-from-v6-to-v6.0.3)
